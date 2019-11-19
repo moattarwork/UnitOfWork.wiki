@@ -43,10 +43,10 @@ To facilitate the paging and projection, The following extensions have been prov
 
 ```csharp
 
-IQueryable<T> PagedBy<T>(this IQueryable<T> queryable, PagingOptions options)
-IQueryable<T> PagedBy<T>(this IQueryable<T> queryable, int pageIndex, int pageSize)
+IQueryable<T> PagedBy<T>(this IQueryable<T> queryable, PagingOptions options);
+IQueryable<T> PagedBy<T>(this IQueryable<T> queryable, int pageIndex, int pageSize);
 
-IQueryable<TResult> ProjectTo<T, TResult>(this IQueryable<T> queryable, Func<T, TResult> projection)
+IQueryable<TResult> ProjectTo<T, TResult>(this IQueryable<T> queryable, Func<T, TResult> projection);
 
 ```
 
